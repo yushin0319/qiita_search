@@ -5,8 +5,8 @@ Qiita API で記事を検索する Flutter アプリ。GitHub description: 「Qi
 ## スタック
 
 - Flutter 3.41.x（Dart SDK ^3.7.2）
-- HTTP: `http` ^1.6.0
-- 環境変数: `flutter_dotenv` ^6.0.1（`.env` を assets に同梱）
+- HTTP: `http` ^1.7.0
+- 環境変数: `flutter_dotenv` ^6.0.2（`.env` を assets に同梱）
 - WebView: `webview_flutter` ^4.14.1
 - 日時フォーマット: `intl` ^0.20.3（`DateFormat`）
 - UI: Material Design
